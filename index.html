@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suscríbete a los canales</title>
+<meta name="claude:search" content="Página de enlaces para suscribirse a dos canales de YouTube de música cristiana, uno de vallenato y otro de merengue. Cada canal se muestra con su imagen promocional y un botón rojo Suscribirme; YouTube le pide al visitante confirmar. También se pueden copiar los enlaces o compartirlos por WhatsApp. Fondo azul noche con luces de escenario doradas, parecida a una página tipo link in bio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#060c18;--ink:#f5efe3;--gold:#e9c46a;--line:rgba(233,196,106,.38)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(120% 85% at 50% 0%,#18305a 0%,#0b1629 48%,var(--bg) 100%);color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;line-height:1.08;margin:0}
+.gold{background:linear-gradient(180deg,#fff0bf,#e3b453 55%,#b8862f);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.stage{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:radial-gradient(60% 80% at 50% 100%,rgba(233,170,80,.22),transparent 70%)}
+.beam{position:absolute;top:-8%;width:46vmax;height:110vmax;background:linear-gradient(180deg,rgba(255,232,175,.30),rgba(255,232,175,0) 72%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);filter:blur(14px);transform-origin:50% 0}
+.beam.l{left:-20vmax;transform:rotate(-30deg);animation:swl 9s ease-in-out infinite}
+.beam.r{right:-20vmax;transform:rotate(30deg);animation:swr 9s ease-in-out infinite}
+@keyframes swl{50%{transform:rotate(-24deg)}}
+@keyframes swr{50%{transform:rotate(24deg)}}
+.spark{position:absolute;background:#ffe9b0;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:tw 3.2s ease-in-out infinite;opacity:.85}
+@keyframes tw{50%{opacity:.15;transform:scale(.55)}}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:34px 16px 44px;text-align:center}
+.pill{display:inline-block;padding:8px 24px;border:1.5px solid var(--gold);border-radius:999px;background:rgba(8,15,30,.75);color:var(--gold);font-weight:800;font-size:clamp(13px,2.2vw,17px);box-shadow:0 0 26px rgba(233,196,106,.28)}
+h1{font-size:clamp(28px,5.6vw,50px);margin-top:20px}
+.lead{font-size:clamp(16px,2.4vw,21px);margin:10px auto 30px;max-width:34em;opacity:.92}
+</style>
+
+<div class="stage" aria-hidden="true">
+  <div class="beam l"></div><div class="beam r"></div>
+  <div id="sparks"></div>
+</div>
+
+<main>
+  <span class="pill">MÚSICA QUE ALABA A DIOS</span>
+  <h1><span class="gold">Suscríbete</span> a los dos canales de <span class="gold">Omar Guerrero</span></h1>
+  <p class="lead">y activa la campanita para escuchar cada canción nueva.</p>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;max-width:900px;margin:0 auto}
+.card{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;padding:12px 12px 22px;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);color:inherit;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 26px 60px rgba(0,0,0,.5),0 0 32px rgba(233,196,106,.25)}
+.card:active{transform:scale(.98)}
+.card:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.card img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:16px;box-shadow:0 0 0 1px rgba(233,196,106,.25)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:14px;background:linear-gradient(180deg,#ff4d45,#d61d23 55%,#a6111a);color:#fff;font-weight:800;font-size:18px;border:1.5px solid #ffb39c;box-shadow:0 8px 22px rgba(214,29,35,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:filter .2s}
+.card:hover .btn{filter:brightness(1.1)}
+.play{width:28px;height:28px;border-radius:8px;background:#fff;display:grid;place-items:center}
+.bell{animation:ring 2.6s ease-in-out infinite;transform-origin:50% 12%}
+@keyframes ring{0%,68%,100%{transform:rotate(0)}74%{transform:rotate(16deg)}80%{transform:rotate(-13deg)}86%{transform:rotate(8deg)}92%{transform:rotate(-4deg)}}
+</style>
+  <div class="cards">
+    <a class="card" href="https://www.youtube.com/@OmarGuerreroAviles?sub_confirmation=1" aria-label="Suscribirme al canal Vallenato Cristiano, @OmarGuerreroAviles, en YouTube">
+      <img src="vallenato.jpg" width="760" height="760" alt="Vallenato Cristiano, @OmarGuerreroAviles: acordeón y guitarra bajo luces de escenario">
+      <span class="btn"><span class="play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1l10 6-10 6z" fill="#d61d23"/></svg></span>Suscribirme a Vallenato <svg class="bell" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a2 2 0 0 1 2 2v.6A7 7 0 0 1 19 11v4l2 3H3l2-3v-4a7 7 0 0 1 5-6.4V4a2 2 0 0 1 2-2zm-2.5 18h5a2.5 2.5 0 0 1-5 0z" fill="#ffd34d"/></svg></span>
+    </a>
+    <a class="card" href="https://www.youtube.com/@OmarGuerreroMerengue?sub_confirmation=1" aria-label="Suscribirme al canal Merengue Cristiano, @OmarGuerreroMerengue, en YouTube">
+      <img src="merengue.jpg" width="760" height="760" alt="Merengue Cristiano, @OmarGuerreroMerengue: tambora, güira y trompeta bajo luces de escenario">
+      <span class="btn"><span class="play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1l10 6-10 6z" fill="#d61d23"/></svg></span>Suscribirme a Merengue <svg class="bell" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a2 2 0 0 1 2 2v.6A7 7 0 0 1 19 11v4l2 3H3l2-3v-4a7 7 0 0 1 5-6.4V4a2 2 0 0 1 2-2zm-2.5 18h5a2.5 2.5 0 0 1-5 0z" fill="#ffd34d"/></svg></span>
+    </a>
+  </div>
+
+<style>
+.note{display:inline-block;margin-top:30px;padding:10px 22px;border:1px solid var(--line);border-radius:999px;background:rgba(8,15,30,.75);font-size:15px;color:#e8dfcc}
+.share{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.sbtn{min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:rgba(8,15,30,.75);color:var(--ink);font:700 15px Montserrat,system-ui,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:border-color .2s,color .2s}
+.sbtn:hover{border-color:var(--gold);color:var(--gold)}
+.sbtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wa{background:#1c8f4e;border-color:#3fd07f}
+.wa:hover{color:#fff;background:#21a85b;border-color:#7ff0ae}
+#msg{min-height:22px;margin-top:10px;font-size:14px;color:var(--gold)}
+</style>
+  <p class="note">Al tocar el botón, YouTube te pedirá confirmar con un toque más. ¡Gracias por tu apoyo! 🙏</p>
+  <div class="share">
+    <a class="sbtn wa" id="wa" href="https://wa.me/">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z" fill="#fff"/></svg>
+      Compartir por WhatsApp
+    </a>
+    <button class="sbtn" id="copy" type="button">Copiar los enlaces</button>
+  </div>
+  <p id="msg" role="status" aria-live="polite"></p>
+</main>
+
+<script>
+{
+  const text = "🙏 ¡Suscríbete y activa la campanita! 🔔\n🪗 Vallenato Cristiano: https://www.youtube.com/@OmarGuerreroAviles?sub_confirmation=1\n🎺 Merengue Cristiano: https://www.youtube.com/@OmarGuerreroMerengue?sub_confirmation=1";
+  document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(text);
+
+  const msg = document.getElementById('msg');
+  document.getElementById('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      msg.textContent = '¡Listo! Enlaces copiados. Pégalos donde quieras.';
+    } catch (e) {
+      msg.textContent = 'No se pudo copiar automáticamente. Usa el botón de WhatsApp.';
+    }
+    setTimeout(() => { msg.textContent = ''; }, 4000);
+  });
+
+  const box = document.getElementById('sparks');
+  const stars = Array.from({length: 16}, () => {
+    const s = 6 + Math.random() * 14;
+    return `<i class="spark" style="left:${(Math.random()*100).toFixed(1)}%;top:${(Math.random()*75).toFixed(1)}%;width:${s.toFixed(0)}px;height:${s.toFixed(0)}px;animation-delay:${(Math.random()*3).toFixed(2)}s"></i>`;
+  });
+  box.innerHTML = stars.join('');
+}
+</script>
+</body>
+</html>
